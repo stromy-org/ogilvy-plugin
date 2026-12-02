@@ -30,14 +30,9 @@ targets:
 - vscode
 - kiro
 - gemini
-portable_capabilities:
-  plugin-workflows:
-    summary: Workflows authored for this plugin and shipped inside it
-    skills:
-    - getting-started
+portable_capabilities: {}
 skills:
-  include:
-  - getting-started
+  include: []
   provider_extras:
   - skill: asset-editor
     providers:
@@ -180,10 +175,7 @@ skills:
     reason: 'Hosted on the OAuth-gated ''stromy-format'' MCP, which the plugin bundles as a Claude connector
       (Connectors tab, hosted sign-in); the other hosts have no hosted sign-in, so it stays Claude-only
       (Invariant #13).'
-  description_overrides:
-    getting-started: Day-0 setup and orientation for this plugin inside Codex -- confirm the MCP servers
-      are reachable, learn how to invoke a skill, and find the right guide. Use when someone is new, asks
-      how to get started, or a skill reports its server is unreachable.
+  description_overrides: {}
 providers:
   openai:
     interface:
